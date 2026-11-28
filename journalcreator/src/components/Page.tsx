@@ -5,7 +5,7 @@ import CourseSchedule from './modules/CourseSchedule';
 const Page = ()=>{
     return (<>
             <SideBar />
-            <section className="w-full flex-1">
+            <section className="flex min-w-0 flex-1 flex-col gap-6">
                 <TopBar />
                 <Outlet>
                     <CourseSchedule />
