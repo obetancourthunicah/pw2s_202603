@@ -1,10 +1,17 @@
+import { RiHome2Line, RiFileAddLine } from "react-icons/ri";
+import { NavLink } from 'react-router';
+
 const SideBar = ()=>{
     return (
         <section className="sidebar">
-            <div className="grid size-12 place-items-center rounded-2xl bg-white/20 text-xs font-semibold">img 1</div>
-            <div className="grid size-12 place-items-center rounded-2xl text-xs font-medium text-white/75">img 2</div>
-            <div className="grid size-12 place-items-center rounded-2xl text-xs font-medium text-white/75">img 3</div>
-            <div className="grid size-12 place-items-center rounded-2xl text-xs font-medium text-white/75">img 4</div>
+            <NavLink to="/" className="sidebar-link active">
+                <RiHome2Line size={32}/>
+            </NavLink>
+            <NavLink to="/courses" className="sidebar-link">
+                <RiFileAddLine size={32} />
+            </NavLink>
+            <div className="sidebar-link">img 3</div>
+            <div className="sidebar-link">img 4</div>
         </section>
     )
 }

@@ -1,8 +1,8 @@
-import Page from './components/Page';
+import Router from './Router';
 function App() {
   return (
     <>
-      <Page></Page>
+      <Router />
     </>
   )
 }
