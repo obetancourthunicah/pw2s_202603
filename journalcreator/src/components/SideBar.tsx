@@ -10,7 +10,9 @@ const SideBar = ()=>{
             <NavLink to="/courses" className="sidebar-link">
                 <RiFileAddLine size={32} />
             </NavLink>
-            <div className="sidebar-link">img 3</div>
+            <NavLink to="/courses/new" className="sidebar-link">
+                <RiFileAddLine size={32} />
+            </NavLink>
             <div className="sidebar-link">img 4</div>
         </section>
     )
